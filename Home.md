@@ -1,1 +1,1 @@
-Welcome to the Silabs-IoT-Developer-Boot-Camp wiki!
+This Does not work
